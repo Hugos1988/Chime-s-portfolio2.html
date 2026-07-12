@@ -1,0 +1,9 @@
+body { 
+
+background-color: yellowgreen;
+}
+img {  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  width: 200px;
+}
